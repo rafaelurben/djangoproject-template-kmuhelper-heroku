@@ -164,7 +164,7 @@ wheels = [
 
 [[package]]
 name = "django-kmuhelper"
-version = "1.8.9"
+version = "1.8.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "defusedxml" },
@@ -175,9 +175,9 @@ dependencies = [
     { name = "rich" },
     { name = "woocommerce" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ef/a6/f325087aff8cf1833542eb9472074c1df9ca458b2b59bda3c40ee5f89f72/django_kmuhelper-1.8.9.tar.gz", hash = "sha256:dd3ba165bdddadb8c6bab06649a1f6b0bedebaf539c6da6c0a40e895f252cdbb", size = 198420, upload-time = "2026-08-07T21:29:04.373Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/78/47/9ab7a0f756ae93eb6cdeab943c1a70e13eba25750322a4cfb2dc9e2ab348/django_kmuhelper-1.8.10.tar.gz", hash = "sha256:4319bf6adc57bd24f986fb154b88ff5c4017a835b14c91a8b1bc463868ee9d18", size = 198903, upload-time = "2026-12-24T21:15:07.446Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a5/96/f3a12e08cb89a90de8aea3fb0e2b9e5c0bdf5fabd3882c9cb659362a8426/django_kmuhelper-1.8.9-py3-none-any.whl", hash = "sha256:48ad7ee14785f74081d0f64e8a5f122cd142cdec369a00bd21cf8b0360e94025", size = 276099, upload-time = "2026-08-07T21:29:02.679Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/c2/7e169fafbfe7f0f8afc70679b6706a45795801204113d8a0a71346053f58/django_kmuhelper-1.8.10-py3-none-any.whl", hash = "sha256:78d69fe46701bb9248c3b92e2fbc71c2ad9f5e753a586f07be2f812211150e29", size = 276572, upload-time = "2026-12-24T21:15:06.118Z" },
 ]
 
 [[package]]
@@ -202,7 +202,7 @@ requires-dist = [
     { name = "dj-database-url", specifier = "==3.2.0" },
     { name = "django", specifier = "==6.1.4" },
     { name = "django-debug-toolbar", specifier = "==9.0.0" },
-    { name = "django-kmuhelper", specifier = "==1.8.9" },
+    { name = "django-kmuhelper", specifier = "==1.8.10" },
     { name = "gunicorn", specifier = "==27.0.1" },
     { name = "mysqlclient", specifier = "==2.3.2" },
     { name = "psycopg", extras = ["binary", "pool"], specifier = "==3.3.11" },
